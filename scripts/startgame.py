@@ -11,7 +11,7 @@ class StartGame:
         pygame.init()
         pygame.mixer.init()
         pygame.font.init()
-        pygame.display.set_caption("Name project")
+        pygame.display.set_caption("Scape Blue")
         
         self.display = pygame.display.set_mode([WIDTH,HEIGHT])
         self.scene = "menu"
@@ -40,7 +40,7 @@ class StartGame:
                 self.current_scene.events(event)
             
             self.fps.tick(60)
-            self.display.fill("black")
+            self.display.fill(BG_COLOR)
             self.current_scene.draw()
             self.current_scene.update()
             pygame.display.flip()
